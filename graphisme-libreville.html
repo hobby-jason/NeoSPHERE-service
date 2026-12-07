@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+/* Choisit le mode d'affichage avant le premier rendu : .js, .anim (animations), .scrub (repli sans défilement natif) */
+(function (h) {
+  h.classList.add('js');
+  try { if (matchMedia('(prefers-reduced-motion: reduce)').matches) return; } catch (e) { return; }
+  h.classList.add('anim');
+  try {
+    if (!(window.CSS && CSS.supports && CSS.supports('animation-timeline: scroll()') && CSS.supports('animation-range: 0% 100%'))) h.classList.add('scrub');
+  } catch (e) { h.classList.add('scrub'); }
+})(document.documentElement);
+</script>
+<script>
+/* Transition entre pages : on indique seulement si l'on arrive sur l'accueil ou sur une page de service. Rien n'est mémorisé. */
+addEventListener('pagereveal', function (e) {
+  if (e.viewTransition) e.viewTransition.types.add(document.getElementById('accueil') ? 'vers-accueil' : 'vers-page');
+});
+</script>
+<title>Graphisme à Libreville : logo, affiche, visuels | NeoSPHERE</title>
+<meta name="description" content="Logo, carte de visite, affiche et visuels pour les réseaux sociaux à Libreville. Retouche photo à partir de 5 000 FCFA, devis gratuit sur WhatsApp.">
+<meta name="author" content="NeoSPHERE">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#08202B">
+<link rel="canonical" href="https://neosphere.gt.tc/graphisme-libreville.html">
+
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://neosphere.gt.tc/graphisme-libreville.html">
+<meta property="og:title" content="Graphisme à Libreville : logo, affiche, visuels | NeoSPHERE">
+<meta property="og:description" content="Logo, carte de visite, affiche et visuels pour les réseaux sociaux à Libreville. Retouche photo à partir de 5 000 FCFA, devis gratuit sur WhatsApp.">
+<meta property="og:image" content="https://neosphere.gt.tc/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="fr_GA">
+<meta property="og:site_name" content="NeoSPHERE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Graphisme à Libreville : logo, affiche, visuels | NeoSPHERE">
+<meta name="twitter:description" content="Logo, carte de visite, affiche et visuels pour les réseaux sociaux à Libreville. Retouche photo à partir de 5 000 FCFA, devis gratuit sur WhatsApp.">
+<meta name="twitter:image" content="https://neosphere.gt.tc/img/og.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://neosphere.gt.tc/graphisme-libreville.html#service",
+  "name": "Graphisme",
+  "serviceType": "Graphisme",
+  "description": "Logo, carte de visite, affiche et visuels pour les réseaux sociaux à Libreville. Retouche photo à partir de 5 000 FCFA, devis gratuit sur WhatsApp.",
+  "url": "https://neosphere.gt.tc/graphisme-libreville.html",
+  "provider": {
+    "@id": "https://neosphere.gt.tc/#entreprise"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Libreville"
+    },
+    {
+      "@type": "City",
+      "name": "Ntoum"
+    }
+  ],
+  "offers": {
+    "@type": "Offer",
+    "priceSpecification": {
+      "@type": "PriceSpecification",
+      "minPrice": 5000,
+      "priceCurrency": "XAF"
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://neosphere.gt.tc/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Graphisme",
+      "item": "https://neosphere.gt.tc/graphisme-libreville.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Quelle différence entre un logo simple et un logo premium ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le logo simple coûte 50 000 à 100 000 FCFA. Le logo premium (120 000 à 300 000 FCFA) comprend une charte et des déclinaisons."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vous proposez des packs pour les réseaux sociaux ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, un pack de 10 visuels pour les réseaux sociaux : 70 000 à 150 000 FCFA. À l’unité, un post ou une story coûte 10 000 à 25 000 FCFA."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vous retouchez aussi les photos ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, à l’unité, de 5 000 à 15 000 FCFA."
+      }
+    }
+  ]
+}
+</script>
+
+<link rel="stylesheet" href="styles.css">
+<!-- Le navigateur attend le titre de la page avant d'animer la transition, pour ne pas glisser vers une page vide -->
+<link rel="expect" href="#titre-page" blocking="render">
+<script type="speculationrules">
+{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/fiches/*"}}]},"eagerness":"moderate"}]}
+</script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<a class="passer" href="#prix">Aller aux prix</a>
+
+<header class="entete">
+  <div class="wrap entete__in">
+    <a class="marque" href="index.html" aria-label="NeoSPHERE, retour à l'accueil">
+      <img src="img/logo-mark.webp" width="96" height="96" alt="">
+      <span>NeoSPHERE</span>
+    </a>
+    <nav class="nav" aria-label="Principale">
+      <ul>
+        <li class="nav__presta">
+          <button class="nav__declencheur" type="button" popovertarget="prestations" aria-controls="prestations" aria-current="true">Prestations <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="panneau" id="prestations" popover="auto" data-courant="4">
+            <div class="wrap panneau__in">
+              <div class="panneau__col">
+                <ul class="panneau__liste" aria-label="Prestations">
+            <li class="ps"><a href="depannage-informatique-libreville.html"><span class="ps-nom">Dépannage informatique</span><span class="ps-prix">à partir de 5&nbsp;000&nbsp;FCFA</span><span class="ps-desc">PC lent, qui plante ou ne démarre plus</span></a><details class="ps__prix" name="ps-panneau"><summary><span class="sr-only">Voir les prix : Dépannage informatique</span><span class="p-signe" aria-hidden="true"></span></summary><dl class="ps-lignes"><div><dt>Diagnostic complet, avec test si nécessaire</dt><dd>10&nbsp;000 à 20&nbsp;000 FCFA</dd></div><div><dt>Réinstallation ou installation (sans clé) et configuration : système, logiciels, pilotes</dt><dd>25&nbsp;000 à 50&nbsp;000 FCFA</dd></div><div><dt>Installation simple (une imprimante, par exemple)</dt><dd>5&nbsp;000 à 15&nbsp;000 FCFA</dd></div><div><dt>Configuration standard : paramétrage basique d’un système ou d’un réseau local</dt><dd>10&nbsp;000 à 25&nbsp;000 FCFA</dd></div><div><dt>Sécurité et sauvegarde : clonage ou transfert de données, sauvegarde automatique, restauration système, pare-feu</dt><dd>15&nbsp;000 à 40&nbsp;000 FCFA</dd></div><div class="devis"><dt>Changement de disque dur, changement ou ajout de RAM</dt><dd>sur devis</dd></div><div><dt>Déplacement à domicile ou en entreprise, selon la distance</dt><dd>5&nbsp;000 à 20&nbsp;000 FCFA</dd></div><div><dt><span class="etiquette">Option</span>Urgence, en moins de 24 h : traitement prioritaire</dt><dd>+ 25&nbsp;% à 50&nbsp;%</dd></div></dl></details></li>
+            <li class="ps"><a href="recuperation-de-fichiers-libreville.html"><span class="ps-nom">Récupération de fichiers</span><span class="ps-prix">à partir de 5&nbsp;000&nbsp;FCFA</span><span class="ps-desc">Photos, documents ou mémoire perdus</span></a><details class="ps__prix" name="ps-panneau"><summary><span class="sr-only">Voir les prix : Récupération de fichiers</span><span class="p-signe" aria-hidden="true"></span></summary><dl class="ps-lignes"><div><dt>Diagnostic simple : évaluation sommaire, sans démontage pour les disques durs</dt><dd>5&nbsp;000 à 10&nbsp;000 FCFA</dd></div><div><dt>Diagnostic approfondi : analyse complète, avec démontage si nécessaire</dt><dd>15&nbsp;000 à 25&nbsp;000 FCFA</dd></div><div><dt>Fichiers supprimés (corbeille vidée)</dt><dd>20&nbsp;000 à 50&nbsp;000 FCFA</dd></div><div><dt>Après un formatage, rapide ou accidentel</dt><dd>50&nbsp;000 à 100&nbsp;000 FCFA</dd></div><div><dt>Support externe endommagé : lecture difficile ou support non reconnu</dt><dd>30&nbsp;000 à 80&nbsp;000 FCFA</dd></div><div><dt>Disque dur avec secteurs défectueux : lecture lente, erreurs matérielles modérées</dt><dd>70&nbsp;000 à 150&nbsp;000 FCFA</dd></div><div><dt><span class="etiquette">Option</span>Urgence, en moins de 24 h : traitement prioritaire</dt><dd>+ 25&nbsp;% à 100&nbsp;%</dd></div><div><dt><span class="etiquette">Option</span>Client entreprise : rapport technique et confidentialité</dt><dd>+ 20&nbsp;% à 50&nbsp;%</dd></div><div><dt><span class="etiquette">Option</span>Clé USB ou disque dur externe fourni pour la copie</dt><dd>à partir de 10&nbsp;000 FCFA</dd></div><div><dt>Déplacement à domicile ou en entreprise, selon la distance</dt><dd>5&nbsp;000 à 20&nbsp;000 FCFA</dd></div></dl></details></li>
+            <li class="ps"><a href="rapport-de-stage-memoire.html"><span class="ps-nom">Rapport de stage et mémoire</span><span class="ps-prix">à partir de 20&nbsp;000&nbsp;FCFA</span><span class="ps-desc">Saisie, mise en page, impression, reliure</span></a><details class="ps__prix" name="ps-panneau"><summary><span class="sr-only">Voir les prix : Rapport de stage et mémoire</span><span class="p-signe" aria-hidden="true"></span></summary><dl class="ps-lignes"><div><dt>Saisie d’un rapport de stage (20 à 40 pages) : saisie, correction, mise en page, illustrations</dt><dd>20&nbsp;000 à 40&nbsp;000 FCFA</dd></div><div><dt>Saisie d’un mémoire (40 à 100 pages) : saisie, correction, mise en page, illustrations</dt><dd>40&nbsp;000 à 100&nbsp;000 FCFA</dd></div><div><dt>Impression noir et blanc, A4</dt><dd>200 à 300 FCFA</dd></div><div><dt>Impression couleur, A4</dt><dd>500 FCFA</dd></div><div><dt>Reliure simple (spirale plastique ou baguette), par exemplaire</dt><dd>2&nbsp;000 à 3&nbsp;500 FCFA</dd></div><div><dt><span class="etiquette">Forfait</span>Rapport de stage complet : saisie, correction, mise en page, impression noir et blanc, reliure</dt><dd>à partir de 55&nbsp;000 FCFA</dd></div><div><dt><span class="etiquette">Forfait</span>Mémoire complet : saisie, correction, mise en page, impression noir et blanc, illustrations, reliure</dt><dd>à partir de 120&nbsp;000 FCFA</dd></div></dl></details></li>
+            <li class="ps"><a href="graphisme-libreville.html" aria-current="page"><span class="ps-nom">Graphisme</span><span class="ps-prix">à partir de 5&nbsp;000&nbsp;FCFA</span><span class="ps-desc">Logo, affiche, visuels pour les réseaux</span></a><details class="ps__prix" name="ps-panneau"><summary><span class="sr-only">Voir les prix : Graphisme</span><span class="p-signe" aria-hidden="true"></span></summary><dl class="ps-lignes"><div class="groupe"><dt>Supports imprimés</dt></div><div><dt>Carte de visite</dt><dd>15&nbsp;000 à 40&nbsp;000 FCFA</dd></div><div><dt>Flyer ou affiche (A4, A3)</dt><dd>20&nbsp;000 à 60&nbsp;000 FCFA</dd></div><div><dt>Brochure ou catalogue, réalisation à la page</dt><dd>8&nbsp;000 à 20&nbsp;000 FCFA</dd></div><div><dt>Bannière</dt><dd>30&nbsp;000 à 70&nbsp;000 FCFA</dd></div><div class="groupe"><dt>Digital et réseaux sociaux</dt></div><div><dt>Visuel pour les réseaux sociaux : post ou story</dt><dd>10&nbsp;000 à 25&nbsp;000 FCFA</dd></div><div><dt>Pack de 10 visuels pour les réseaux sociaux</dt><dd>70&nbsp;000 à 150&nbsp;000 FCFA</dd></div><div><dt>Bannière web (Facebook, YouTube, LinkedIn…)</dt><dd>15&nbsp;000 à 40&nbsp;000 FCFA</dd></div><div class="groupe"><dt>Identité visuelle</dt></div><div><dt>Logo simple</dt><dd>50&nbsp;000 à 100&nbsp;000 FCFA</dd></div><div><dt>Logo premium, avec charte et déclinaisons</dt><dd>120&nbsp;000 à 300&nbsp;000 FCFA</dd></div><div><dt>Charte graphique complète</dt><dd>250&nbsp;000 à 500&nbsp;000 FCFA</dd></div><div class="groupe"><dt>Autres prestations</dt></div><div><dt>Retouche photo, à l’unité</dt><dd>5&nbsp;000 à 15&nbsp;000 FCFA</dd></div><div><dt>Montage d’affiche événementielle</dt><dd>20&nbsp;000 à 60&nbsp;000 FCFA</dd></div></dl></details></li>
+            <li class="ps"><a href="montage-video-libreville.html"><span class="ps-nom">Montage vidéo</span><span class="ps-prix">à partir de 35&nbsp;000&nbsp;FCFA</span><span class="ps-desc">Vidéos courtes, sous-titres, miniatures</span></a><details class="ps__prix" name="ps-panneau"><summary><span class="sr-only">Voir les prix : Montage vidéo</span><span class="p-signe" aria-hidden="true"></span></summary><dl class="ps-lignes"><div class="groupe"><dt>Montage standard</dt></div><div><dt>Vidéo de 1 à 3 minutes</dt><dd>60&nbsp;000 FCFA</dd></div><div><dt>Vidéo de 3 à 10 minutes</dt><dd>120&nbsp;000 FCFA</dd></div><div><dt>Vidéo de 10 à 20 minutes</dt><dd>220&nbsp;000 FCFA</dd></div><div class="groupe"><dt>Montage avancé : effets professionnels, transitions complexes, habillage graphique, titrage sur mesure</dt></div><div><dt>Vidéo de 1 à 3 minutes</dt><dd>120&nbsp;000 FCFA</dd></div><div><dt>Vidéo de 3 à 10 minutes</dt><dd>250&nbsp;000 FCFA</dd></div><div><dt>Vidéo de 10 à 20 minutes</dt><dd>450&nbsp;000 FCFA</dd></div><div class="groupe"><dt>Contenus pour les réseaux sociaux</dt></div><div><dt>Vidéo courte</dt><dd>35&nbsp;000 FCFA</dd></div><div><dt>Pack de 5 vidéos (60 secondes ou moins)</dt><dd>150&nbsp;000 FCFA</dd></div><div><dt>Pack de 10 vidéos (60 secondes ou moins)</dt><dd>280&nbsp;000 FCFA</dd></div><div class="groupe"><dt>Autres prestations</dt></div><div><dt>Sous-titrage professionnel, à la minute de vidéo</dt><dd>12&nbsp;000 FCFA</dd></div><div><dt>Correction colorimétrique</dt><dd>25&nbsp;000 FCFA</dd></div><div><dt>Création de miniatures, à l’unité</dt><dd>20&nbsp;000 FCFA</dd></div><div><dt>Voix off professionnelle : fournie, mixée ou générée</dt><dd>30&nbsp;000 FCFA</dd></div><div><dt>Musique professionnelle sous licence, par titre</dt><dd>15&nbsp;000 FCFA</dd></div><div class="groupe"><dt>Délais express, en pourcentage du prix total</dt></div><div><dt><span class="etiquette">Option</span>Livraison en 24 h</dt><dd>+ 50&nbsp;%</dd></div><div><dt><span class="etiquette">Option</span>Livraison en 48 h</dt><dd>+ 25&nbsp;%</dd></div></dl></details></li>
+            <li class="ps"><a href="creation-site-web-libreville.html"><span class="ps-nom">Création de site web</span><span class="ps-prix">pack 590&nbsp;000&nbsp;FCFA</span><span class="ps-desc">Site vitrine et identité visuelle</span></a><details class="ps__prix" name="ps-panneau"><summary><span class="sr-only">Voir les prix : Création de site web</span><span class="p-signe" aria-hidden="true"></span></summary><dl class="ps-lignes"><div class="groupe"><dt>Site vitrine</dt></div><div><dt>Conception graphique personnalisée</dt><dd>150&nbsp;000 FCFA</dd></div><div><dt>Intégration responsive</dt><dd>180&nbsp;000 FCFA</dd></div><div><dt>Formulaire de contact fonctionnel</dt><dd>80&nbsp;000 FCFA</dd></div><div><dt>Optimisation SEO de base</dt><dd>100&nbsp;000 FCFA</dd></div><div><dt>Mise en ligne et configuration</dt><dd>80&nbsp;000 FCFA</dd></div><div><dt><span class="etiquette">Pack</span>Site vitrine complet</dt><dd>590&nbsp;000 FCFA</dd></div><div class="groupe"><dt>Identité visuelle</dt></div><div><dt>Création de logo</dt><dd>120&nbsp;000 FCFA</dd></div><div><dt>Palette de couleurs et typographies adaptées au web</dt><dd>60&nbsp;000 FCFA</dd></div><div><dt>Charte graphique web (document PDF)</dt><dd>80&nbsp;000 FCFA</dd></div><div><dt>Maquette UI/UX (Figma…)</dt><dd>100&nbsp;000 FCFA</dd></div><div><dt><span class="etiquette">Pack</span>Identité visuelle complète</dt><dd>260&nbsp;000 FCFA</dd></div></dl></details></li>
+                </ul>
+                <p class="panneau__bas"><a href="index.html#tarifs">Voir tous les tarifs</a></p>
+              </div>
+              <svg class="mini-globe" viewBox="-122 -122 244 244" aria-hidden="true" focusable="false">
+        <circle class="g-contour" r="100"/>
+        <g class="mg-orbite">
+          <g class="g-lignes">
+            <ellipse rx="46" ry="100" transform="rotate(-22)"/>
+            <ellipse rx="100" ry="40" transform="rotate(-22)"/>
+          </g>
+          <path class="g-reseau" d="M70.0 0.0 L35.0 60.6 L-35.0 60.6 L-70.0 0.0 L-35.0 -60.6 L35.0 -60.6"/>
+          <circle cx="70.0" cy="0.0" r="8"/>
+          <circle cx="35.0" cy="60.6" r="8"/>
+          <circle cx="-35.0" cy="60.6" r="8"/>
+          <circle cx="-70.0" cy="0.0" r="8"/>
+          <circle cx="-35.0" cy="-60.6" r="8"/>
+          <circle cx="35.0" cy="-60.6" r="8"/>
+        </g>
+        <circle class="mg-cible" cx="70" cy="0" r="15"/>
+      </svg>
+            </div>
+          </div>
+        </li>
+        <li><a href="index.html#etapes">Étapes</a></li>
+        <li><a href="index.html#tarifs">Tarifs</a></li>
+        <li><a href="index.html#a-propos">À propos</a></li>
+        <li><a href="index.html#questions">Questions</a></li>
+      </ul>
+    </nav>
+    <div class="menu">
+      <button class="menu__bouton" type="button" popovertarget="menu-telephone" aria-controls="menu-telephone" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <div class="menu__liste" id="menu-telephone" popover="auto" data-courant="4">
+        <p class="menu__titre" id="menu-titre">Prestations</p>
+        <ul aria-labelledby="menu-titre">
+            <li class="ps"><a href="depannage-informatique-libreville.html"><span class="ps-nom">Dépannage informatique</span></a><details class="ps__prix" name="ps-telephone"><summary><span class="sr-only">Voir les prix : Dépannage informatique</span><span class="p-signe" aria-hidden="true"></span></summary><dl class="ps-lignes"><div><dt>Diagnostic complet, avec test si nécessaire</dt><dd>10&nbsp;000 à 20&nbsp;000 FCFA</dd></div><div><dt>Réinstallation ou installation (sans clé) et configuration : système, logiciels, pilotes</dt><dd>25&nbsp;000 à 50&nbsp;000 FCFA</dd></div><div><dt>Installation simple (une imprimante, par exemple)</dt><dd>5&nbsp;000 à 15&nbsp;000 FCFA</dd></div><div><dt>Configuration standard : paramétrage basique d’un système ou d’un réseau local</dt><dd>10&nbsp;000 à 25&nbsp;000 FCFA</dd></div><div><dt>Sécurité et sauvegarde : clonage ou transfert de données, sauvegarde automatique, restauration système, pare-feu</dt><dd>15&nbsp;000 à 40&nbsp;000 FCFA</dd></div><div class="devis"><dt>Changement de disque dur, changement ou ajout de RAM</dt><dd>sur devis</dd></div><div><dt>Déplacement à domicile ou en entreprise, selon la distance</dt><dd>5&nbsp;000 à 20&nbsp;000 FCFA</dd></div><div><dt><span class="etiquette">Option</span>Urgence, en moins de 24 h : traitement prioritaire</dt><dd>+ 25&nbsp;% à 50&nbsp;%</dd></div></dl></details></li>
+            <li class="ps"><a href="recuperation-de-fichiers-libreville.html"><span class="ps-nom">Récupération de fichiers</span></a><details class="ps__prix" name="ps-telephone"><summary><span class="sr-only">Voir les prix : Récupération de fichiers</span><span class="p-signe" aria-hidden="true"></span></summary><dl class="ps-lignes"><div><dt>Diagnostic simple : évaluation sommaire, sans démontage pour les disques durs</dt><dd>5&nbsp;000 à 10&nbsp;000 FCFA</dd></div><div><dt>Diagnostic approfondi : analyse complète, avec démontage si nécessaire</dt><dd>15&nbsp;000 à 25&nbsp;000 FCFA</dd></div><div><dt>Fichiers supprimés (corbeille vidée)</dt><dd>20&nbsp;000 à 50&nbsp;000 FCFA</dd></div><div><dt>Après un formatage, rapide ou accidentel</dt><dd>50&nbsp;000 à 100&nbsp;000 FCFA</dd></div><div><dt>Support externe endommagé : lecture difficile ou support non reconnu</dt><dd>30&nbsp;000 à 80&nbsp;000 FCFA</dd></div><div><dt>Disque dur avec secteurs défectueux : lecture lente, erreurs matérielles modérées</dt><dd>70&nbsp;000 à 150&nbsp;000 FCFA</dd></div><div><dt><span class="etiquette">Option</span>Urgence, en moins de 24 h : traitement prioritaire</dt><dd>+ 25&nbsp;% à 100&nbsp;%</dd></div><div><dt><span class="etiquette">Option</span>Client entreprise : rapport technique et confidentialité</dt><dd>+ 20&nbsp;% à 50&nbsp;%</dd></div><div><dt><span class="etiquette">Option</span>Clé USB ou disque dur externe fourni pour la copie</dt><dd>à partir de 10&nbsp;000 FCFA</dd></div><div><dt>Déplacement à domicile ou en entreprise, selon la distance</dt><dd>5&nbsp;000 à 20&nbsp;000 FCFA</dd></div></dl></details></li>
+            <li class="ps"><a href="rapport-de-stage-memoire.html"><span class="ps-nom">Rapport de stage et mémoire</span></a><details class="ps__prix" name="ps-telephone"><summary><span class="sr-only">Voir les prix : Rapport de stage et mémoire</span><span class="p-signe" aria-hidden="true"></span></summary><dl class="ps-lignes"><div><dt>Saisie d’un rapport de stage (20 à 40 pages) : saisie, correction, mise en page, illustrations</dt><dd>20&nbsp;000 à 40&nbsp;000 FCFA</dd></div><div><dt>Saisie d’un mémoire (40 à 100 pages) : saisie, correction, mise en page, illustrations</dt><dd>40&nbsp;000 à 100&nbsp;000 FCFA</dd></div><div><dt>Impression noir et blanc, A4</dt><dd>200 à 300 FCFA</dd></div><div><dt>Impression couleur, A4</dt><dd>500 FCFA</dd></div><div><dt>Reliure simple (spirale plastique ou baguette), par exemplaire</dt><dd>2&nbsp;000 à 3&nbsp;500 FCFA</dd></div><div><dt><span class="etiquette">Forfait</span>Rapport de stage complet : saisie, correction, mise en page, impression noir et blanc, reliure</dt><dd>à partir de 55&nbsp;000 FCFA</dd></div><div><dt><span class="etiquette">Forfait</span>Mémoire complet : saisie, correction, mise en page, impression noir et blanc, illustrations, reliure</dt><dd>à partir de 120&nbsp;000 FCFA</dd></div></dl></details></li>
+            <li class="ps"><a href="graphisme-libreville.html" aria-current="page"><span class="ps-nom">Graphisme</span></a><details class="ps__prix" name="ps-telephone"><summary><span class="sr-only">Voir les prix : Graphisme</span><span class="p-signe" aria-hidden="true"></span></summary><dl class="ps-lignes"><div class="groupe"><dt>Supports imprimés</dt></div><div><dt>Carte de visite</dt><dd>15&nbsp;000 à 40&nbsp;000 FCFA</dd></div><div><dt>Flyer ou affiche (A4, A3)</dt><dd>20&nbsp;000 à 60&nbsp;000 FCFA</dd></div><div><dt>Brochure ou catalogue, réalisation à la page</dt><dd>8&nbsp;000 à 20&nbsp;000 FCFA</dd></div><div><dt>Bannière</dt><dd>30&nbsp;000 à 70&nbsp;000 FCFA</dd></div><div class="groupe"><dt>Digital et réseaux sociaux</dt></div><div><dt>Visuel pour les réseaux sociaux : post ou story</dt><dd>10&nbsp;000 à 25&nbsp;000 FCFA</dd></div><div><dt>Pack de 10 visuels pour les réseaux sociaux</dt><dd>70&nbsp;000 à 150&nbsp;000 FCFA</dd></div><div><dt>Bannière web (Facebook, YouTube, LinkedIn…)</dt><dd>15&nbsp;000 à 40&nbsp;000 FCFA</dd></div><div class="groupe"><dt>Identité visuelle</dt></div><div><dt>Logo simple</dt><dd>50&nbsp;000 à 100&nbsp;000 FCFA</dd></div><div><dt>Logo premium, avec charte et déclinaisons</dt><dd>120&nbsp;000 à 300&nbsp;000 FCFA</dd></div><div><dt>Charte graphique complète</dt><dd>250&nbsp;000 à 500&nbsp;000 FCFA</dd></div><div class="groupe"><dt>Autres prestations</dt></div><div><dt>Retouche photo, à l’unité</dt><dd>5&nbsp;000 à 15&nbsp;000 FCFA</dd></div><div><dt>Montage d’affiche événementielle</dt><dd>20&nbsp;000 à 60&nbsp;000 FCFA</dd></div></dl></details></li>
+            <li class="ps"><a href="montage-video-libreville.html"><span class="ps-nom">Montage vidéo</span></a><details class="ps__prix" name="ps-telephone"><summary><span class="sr-only">Voir les prix : Montage vidéo</span><span class="p-signe" aria-hidden="true"></span></summary><dl class="ps-lignes"><div class="groupe"><dt>Montage standard</dt></div><div><dt>Vidéo de 1 à 3 minutes</dt><dd>60&nbsp;000 FCFA</dd></div><div><dt>Vidéo de 3 à 10 minutes</dt><dd>120&nbsp;000 FCFA</dd></div><div><dt>Vidéo de 10 à 20 minutes</dt><dd>220&nbsp;000 FCFA</dd></div><div class="groupe"><dt>Montage avancé : effets professionnels, transitions complexes, habillage graphique, titrage sur mesure</dt></div><div><dt>Vidéo de 1 à 3 minutes</dt><dd>120&nbsp;000 FCFA</dd></div><div><dt>Vidéo de 3 à 10 minutes</dt><dd>250&nbsp;000 FCFA</dd></div><div><dt>Vidéo de 10 à 20 minutes</dt><dd>450&nbsp;000 FCFA</dd></div><div class="groupe"><dt>Contenus pour les réseaux sociaux</dt></div><div><dt>Vidéo courte</dt><dd>35&nbsp;000 FCFA</dd></div><div><dt>Pack de 5 vidéos (60 secondes ou moins)</dt><dd>150&nbsp;000 FCFA</dd></div><div><dt>Pack de 10 vidéos (60 secondes ou moins)</dt><dd>280&nbsp;000 FCFA</dd></div><div class="groupe"><dt>Autres prestations</dt></div><div><dt>Sous-titrage professionnel, à la minute de vidéo</dt><dd>12&nbsp;000 FCFA</dd></div><div><dt>Correction colorimétrique</dt><dd>25&nbsp;000 FCFA</dd></div><div><dt>Création de miniatures, à l’unité</dt><dd>20&nbsp;000 FCFA</dd></div><div><dt>Voix off professionnelle : fournie, mixée ou générée</dt><dd>30&nbsp;000 FCFA</dd></div><div><dt>Musique professionnelle sous licence, par titre</dt><dd>15&nbsp;000 FCFA</dd></div><div class="groupe"><dt>Délais express, en pourcentage du prix total</dt></div><div><dt><span class="etiquette">Option</span>Livraison en 24 h</dt><dd>+ 50&nbsp;%</dd></div><div><dt><span class="etiquette">Option</span>Livraison en 48 h</dt><dd>+ 25&nbsp;%</dd></div></dl></details></li>
+            <li class="ps"><a href="creation-site-web-libreville.html"><span class="ps-nom">Création de site web</span></a><details class="ps__prix" name="ps-telephone"><summary><span class="sr-only">Voir les prix : Création de site web</span><span class="p-signe" aria-hidden="true"></span></summary><dl class="ps-lignes"><div class="groupe"><dt>Site vitrine</dt></div><div><dt>Conception graphique personnalisée</dt><dd>150&nbsp;000 FCFA</dd></div><div><dt>Intégration responsive</dt><dd>180&nbsp;000 FCFA</dd></div><div><dt>Formulaire de contact fonctionnel</dt><dd>80&nbsp;000 FCFA</dd></div><div><dt>Optimisation SEO de base</dt><dd>100&nbsp;000 FCFA</dd></div><div><dt>Mise en ligne et configuration</dt><dd>80&nbsp;000 FCFA</dd></div><div><dt><span class="etiquette">Pack</span>Site vitrine complet</dt><dd>590&nbsp;000 FCFA</dd></div><div class="groupe"><dt>Identité visuelle</dt></div><div><dt>Création de logo</dt><dd>120&nbsp;000 FCFA</dd></div><div><dt>Palette de couleurs et typographies adaptées au web</dt><dd>60&nbsp;000 FCFA</dd></div><div><dt>Charte graphique web (document PDF)</dt><dd>80&nbsp;000 FCFA</dd></div><div><dt>Maquette UI/UX (Figma…)</dt><dd>100&nbsp;000 FCFA</dd></div><div><dt><span class="etiquette">Pack</span>Identité visuelle complète</dt><dd>260&nbsp;000 FCFA</dd></div></dl></details></li>
+        </ul>
+        <ul>
+          <li><a href="index.html#etapes">Étapes</a></li>
+          <li><a href="index.html#tarifs">Tarifs</a></li>
+          <li><a href="index.html#a-propos">À propos</a></li>
+          <li><a href="index.html#questions">Questions</a></li>
+          <li><a href="tel:+24162872449">Appeler</a></li>
+        </ul>
+      </div>
+    </div>
+    <button class="bot-lanceur" type="button" aria-expanded="false" aria-controls="bot" title="Assistant NeoSPHERE">
+      <img src="img/logo-mark.webp" width="96" height="96" alt="">
+      <span>Assistant</span>
+    </button>
+    <a class="btn btn--soleil btn--petit" href="https://wa.me/24176523089?text=Bonjour%20NeoSPHERE%2C%20je%20vous%20%C3%A9cris%20depuis%20votre%20site.%20Voici%20mon%20besoin%20%3A%20" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 21l1.9-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+      <span class="entete__wa">WhatsApp</span>
+    </a>
+  </div>
+</header>
+
+<main id="principal">
+  <section class="bloc sombre page-tete" aria-labelledby="titre-page">
+    <svg class="globe-fond" data-vue="4" viewBox="-110 -110 220 220" aria-hidden="true" focusable="false">
+      <g class="g-vue">
+        <g class="g-lignes">
+          <ellipse rx="46" ry="100" transform="rotate(-22)"/>
+          <ellipse rx="100" ry="40" transform="rotate(-22)"/>
+          <path d="M-100 -34 C-40 -30 20 20 100 66"/>
+        </g>
+        <path class="g-reseau" d="M-66 14 C-44 -10 -6 -26 30 -18 C56 -12 62 32 50 58"/>
+        <circle class="noeud__actif" cx="-66" cy="14" r="6"/>
+        <circle class="noeud__actif" cx="30" cy="-18" r="6"/>
+        <circle class="noeud__actif" cx="50" cy="58" r="6"/>
+      </g>
+      <circle class="g-contour" r="100"/>
+    </svg>
+    <div class="wrap">
+      <nav class="fil" aria-label="Fil d'Ariane">
+        <ol>
+          <li><a href="index.html">Accueil</a></li>
+          <li><span aria-current="page">Graphisme</span></li>
+        </ol>
+      </nav>
+      <h1 id="titre-page">Logo, affiche, visuels : votre activité doit se voir</h1>
+      <p class="lead">Des supports clairs, pensés pour WhatsApp, Facebook et l’impression. Un visuel pour les réseaux démarre à 10&nbsp;000&nbsp;FCFA, une retouche photo à 5&nbsp;000&nbsp;FCFA.</p>
+      <div class="actions">
+        <a class="btn btn--soleil" href="https://wa.me/24176523089?text=Bonjour%20NeoSPHERE%2C%20je%20voudrais%20un%20devis%20pour%20%3A%20graphisme%20%28logo%2C%20affiche%2C%20visuels%29." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 21l1.9-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+          Demander ce devis
+        </a>
+        <a class="btn btn--contour" href="tel:+24162872449">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h3.5l1.5 4-2 1.5a11 11 0 0 0 5.5 5.5L15 12l4 1.5V17a2 2 0 0 1-2 2A14 14 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg>
+          Appeler
+        </a>
+        <a class="lien-clair" href="#prix">Voir les prix</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="demontage" data-mode="sortir" style="--n:5" aria-labelledby="t-demo">
+    <div class="demontage__scene">
+      <div class="demontage__corps">
+        <h2 id="t-demo">Un visuel, calque par calque</h2>
+        <a class="saut" href="#prix">Passer aux tarifs</a>
+        <svg class="demo" viewBox="-120 -230 330 420" aria-hidden="true" focusable="false"><defs><linearGradient id="d-ecran" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1BA1DE" stop-opacity=".85"/><stop offset="1" stop-color="#103050"/></linearGradient></defs><g class="pc " style="--t:0px 0px;--r:0deg;--a:0;--b:1"><g class="bx calque fond"><polygon class="fb" points="-121.2,70.0 -34.6,120.0 -34.6,118.6 -121.2,68.6"/><polygon class="fc" points="86.6,50.0 -34.6,120.0 -34.6,118.6 86.6,48.6"/><polygon class="fa" points="0.0,-1.4 86.6,48.6 -34.6,118.6 -121.2,68.6"/></g><g class="pl " transform="matrix(0.8660 0.5 -0.8660 0.5 0 -1.40)"><rect class="aplat" x="0" y="0" width="100" height="140"/></g></g>
+<g class="pc " style="--t:0px -46px;--r:0deg;--a:0.14;--b:0.34"><g class="bx calque"><polygon class="fb" points="-121.2,68.0 -34.6,118.0 -34.6,116.6 -121.2,66.6"/><polygon class="fc" points="86.6,48.0 -34.6,118.0 -34.6,116.6 86.6,46.6"/><polygon class="fa" points="0.0,-3.4 86.6,46.6 -34.6,116.6 -121.2,66.6"/></g><g class="pl " transform="matrix(0.8660 0.5 -0.8660 0.5 0 -3.40)"><circle class="imgsoleil" cx="64" cy="48" r="24"/><path class="vague" d="M0 104 C20 92 36 116 56 104 S88 94 100 102 V140 H0 Z"/><path class="vague2" d="M0 118 C22 108 38 130 58 120 S88 112 100 118 V140 H0 Z"/></g></g>
+<g class="pc " style="--t:0px -92px;--r:0deg;--a:0.32;--b:0.52"><g class="bx calque"><polygon class="fb" points="-121.2,66.0 -34.6,116.0 -34.6,114.6 -121.2,64.6"/><polygon class="fc" points="86.6,46.0 -34.6,116.0 -34.6,114.6 86.6,44.6"/><polygon class="fa" points="0.0,-5.4 86.6,44.6 -34.6,114.6 -121.2,64.6"/></g><g class="pl " transform="matrix(0.8660 0.5 -0.8660 0.5 0 -5.40)"><rect class="img" x="10" y="62" width="80" height="44" rx="2"/><circle class="imgsoleil" cx="72" cy="74" r="5"/><path class="img-m" d="M10 106 L34 82 L50 96 L62 88 L90 106 Z"/></g></g>
+<g class="pc " style="--t:0px -138px;--r:0deg;--a:0.5;--b:0.7"><g class="bx calque"><polygon class="fb" points="-121.2,64.0 -34.6,114.0 -34.6,112.6 -121.2,62.6"/><polygon class="fc" points="86.6,44.0 -34.6,114.0 -34.6,112.6 86.6,42.6"/><polygon class="fa" points="0.0,-7.4 86.6,42.6 -34.6,112.6 -121.2,62.6"/></g><g class="pl " transform="matrix(0.8660 0.5 -0.8660 0.5 0 -7.40)"><circle class="marque-c" cx="24" cy="24" r="11"/><circle class="marque-i" cx="24" cy="24" r="5"/><path class="marque-t" d="M8 24 H40 M24 8 V40"/></g></g>
+<g class="pc " style="--t:0px -184px;--r:0deg;--a:0.68;--b:0.88"><g class="bx calque"><polygon class="fb" points="-121.2,62.0 -34.6,112.0 -34.6,110.6 -121.2,60.6"/><polygon class="fc" points="86.6,42.0 -34.6,112.0 -34.6,110.6 86.6,40.6"/><polygon class="fa" points="0.0,-9.4 86.6,40.6 -34.6,110.6 -121.2,60.6"/></g><g class="pl " transform="matrix(0.8660 0.5 -0.8660 0.5 0 -9.40)"><rect class="txt-b" x="12" y="116" width="62" height="7"/><rect class="txt-b" x="12" y="128" width="40" height="4"/></g></g></svg>
+        <ol class="legendes">
+          <li class="leg" style="--a:0.0;--b:0.2">
+            <span class="leg__t">Flyer ou affiche (A4, A3)</span>
+            <span class="leg__p">20&nbsp;000 à 60&nbsp;000 FCFA</span>
+          </li>
+          <li class="leg" style="--a:0.2;--b:0.42">
+            <span class="leg__t">Logo simple</span>
+            <span class="leg__p">50&nbsp;000 à 100&nbsp;000 FCFA</span>
+          </li>
+          <li class="leg" style="--a:0.42;--b:0.64">
+            <span class="leg__t">Visuel pour les réseaux sociaux : post ou story</span>
+            <span class="leg__p">10&nbsp;000 à 25&nbsp;000 FCFA</span>
+          </li>
+          <li class="leg" style="--a:0.64;--b:0.84">
+            <span class="leg__t">Retouche photo, à l’unité</span>
+            <span class="leg__p">5&nbsp;000 à 15&nbsp;000 FCFA</span>
+          </li>
+          <li class="leg" style="--a:0.84;--b:1.0">
+            <span class="leg__t">Des supports clairs, pensés pour WhatsApp, Facebook et l’impression</span>
+            <div class="actions"><a class="btn btn--soleil" href="https://wa.me/24176523089?text=Bonjour%20NeoSPHERE%2C%20je%20voudrais%20un%20devis%20pour%20%3A%20graphisme%20%28logo%2C%20affiche%2C%20visuels%29." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 21l1.9-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg>Demander ce devis</a></div>
+          </li>
+        </ol>
+      </div>
+      <span class="fil" aria-hidden="true"></span>
+    </div>
+  </section>
+
+  <section class="bloc fond-a" id="prix" aria-labelledby="t-prix">
+    <div class="wrap">
+      <h2 id="t-prix">Les prix</h2>
+      <p class="intro">Tous les montants sont en FCFA et indicatifs. Le devis gratuit fixe le prix exact selon votre cas.</p>
+      <div class="prestation--page">
+        <div class="p-corps">
+          <dl class="lignes">
+              <div class="groupe"><dt>Supports imprimés</dt></div>
+              <div><dt>Carte de visite</dt><dd>15&nbsp;000 à 40&nbsp;000 FCFA</dd></div>
+              <div><dt>Flyer ou affiche (A4, A3)</dt><dd>20&nbsp;000 à 60&nbsp;000 FCFA</dd></div>
+              <div><dt>Brochure ou catalogue, réalisation à la page</dt><dd>8&nbsp;000 à 20&nbsp;000 FCFA</dd></div>
+              <div><dt>Bannière</dt><dd>30&nbsp;000 à 70&nbsp;000 FCFA</dd></div>
+              <div class="groupe"><dt>Digital et réseaux sociaux</dt></div>
+              <div><dt>Visuel pour les réseaux sociaux : post ou story</dt><dd>10&nbsp;000 à 25&nbsp;000 FCFA</dd></div>
+              <div><dt>Pack de 10 visuels pour les réseaux sociaux</dt><dd>70&nbsp;000 à 150&nbsp;000 FCFA</dd></div>
+              <div><dt>Bannière web (Facebook, YouTube, LinkedIn…)</dt><dd>15&nbsp;000 à 40&nbsp;000 FCFA</dd></div>
+              <div class="groupe"><dt>Identité visuelle</dt></div>
+              <div><dt>Logo simple</dt><dd>50&nbsp;000 à 100&nbsp;000 FCFA</dd></div>
+              <div><dt>Logo premium, avec charte et déclinaisons</dt><dd>120&nbsp;000 à 300&nbsp;000 FCFA</dd></div>
+              <div><dt>Charte graphique complète</dt><dd>250&nbsp;000 à 500&nbsp;000 FCFA</dd></div>
+              <div class="groupe"><dt>Autres prestations</dt></div>
+              <div><dt>Retouche photo, à l’unité</dt><dd>5&nbsp;000 à 15&nbsp;000 FCFA</dd></div>
+              <div><dt>Montage d’affiche événementielle</dt><dd>20&nbsp;000 à 60&nbsp;000 FCFA</dd></div>
+            </dl>
+          
+          <div class="p-actions">
+            <a class="btn btn--soleil" href="https://wa.me/24176523089?text=Bonjour%20NeoSPHERE%2C%20je%20voudrais%20un%20devis%20pour%20%3A%20graphisme%20%28logo%2C%20affiche%2C%20visuels%29." target="_blank" rel="noopener">Demander ce devis</a>
+            <a class="lien" href="fiches/graphisme.pdf" target="_blank" rel="noopener">Fiche tarifaire en PDF</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloc fond-b" aria-labelledby="t-avant">
+    <div class="wrap deux">
+      <div>
+        <h2 id="t-avant">Pour un devis rapide</h2>
+        <p>Rassemblez ce que vous avez déjà, même en désordre :</p>
+        <ul class="avant">
+          <li>Votre logo actuel et vos couleurs, s’ils existent.</li>
+          <li>Les textes à afficher : nom, téléphone, adresse, prix.</li>
+          <li>Un ou deux exemples de visuels que vous aimez.</li>
+          <li>Le format d’usage : post, story, affiche A3, carte de visite.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Comment ça se passe</h2>
+        <ol class="etapes">
+          <li class="etape">
+            <h3>Vous nous écrivez</h3>
+            <p>Sur WhatsApp ou par téléphone. Décrivez le problème, joignez une photo ou une capture d’écran si vous pouvez.</p>
+          </li>
+          <li class="etape">
+            <h3>On vous donne le prix</h3>
+            <p>Devis gratuit. Pour une panne ou des fichiers perdus, un diagnostic précise le coût avant toute intervention.</p>
+          </li>
+          <li class="etape">
+            <h3>Vous validez, on intervient</h3>
+            <p>À domicile, en entreprise, ou à distance pour le design web et le graphisme.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloc fond-a" aria-labelledby="t-faq">
+    <div class="wrap">
+      <h2 id="t-faq">Questions sur ce service</h2>
+      <div class="faq">
+        <details class="question" name="faq">
+          <summary>Quelle différence entre un logo simple et un logo premium ? <span class="p-signe" aria-hidden="true"></span></summary>
+          <p>Le logo simple coûte 50&nbsp;000 à 100&nbsp;000&nbsp;FCFA. Le logo premium (120&nbsp;000 à 300&nbsp;000&nbsp;FCFA) comprend une charte et des déclinaisons.</p>
+        </details>
+        <details class="question" name="faq">
+          <summary>Vous proposez des packs pour les réseaux sociaux ? <span class="p-signe" aria-hidden="true"></span></summary>
+          <p>Oui, un pack de 10 visuels pour les réseaux sociaux : 70&nbsp;000 à 150&nbsp;000&nbsp;FCFA. À l’unité, un post ou une story coûte 10&nbsp;000 à 25&nbsp;000&nbsp;FCFA.</p>
+        </details>
+        <details class="question" name="faq">
+          <summary>Vous retouchez aussi les photos ? <span class="p-signe" aria-hidden="true"></span></summary>
+          <p>Oui, à l’unité, de 5&nbsp;000 à 15&nbsp;000&nbsp;FCFA.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloc sombre final" id="contact" aria-labelledby="t-contact">
+    <div class="wrap deux">
+      <div>
+        <h2 id="t-contact">Un message suffit pour démarrer.</h2>
+        <p>Décrivez votre besoin sur WhatsApp : vous recevez un prix avant que quoi que ce soit commence.</p>
+        <div class="actions">
+          <a class="btn btn--soleil" href="https://wa.me/24176523089?text=Bonjour%20NeoSPHERE%2C%20je%20voudrais%20un%20devis%20pour%20%3A%20graphisme%20%28logo%2C%20affiche%2C%20visuels%29." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 21l1.9-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+            Écrire sur WhatsApp
+          </a>
+          <a class="btn btn--contour" href="tel:+24162872449">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h3.5l1.5 4-2 1.5a11 11 0 0 0 5.5 5.5L15 12l4 1.5V17a2 2 0 0 1-2 2A14 14 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg>
+            Appeler
+          </a>
+        </div>
+      </div>
+      <div>
+        <h2>Les autres services</h2>
+        <ul class="autres">
+          <li><a href="depannage-informatique-libreville.html">Dépannage informatique <span>à partir de 5&nbsp;000&nbsp;FCFA</span></a></li>
+          <li><a href="recuperation-de-fichiers-libreville.html">Récupération de fichiers <span>à partir de 5&nbsp;000&nbsp;FCFA</span></a></li>
+          <li><a href="rapport-de-stage-memoire.html">Rapport de stage et mémoire <span>à partir de 20&nbsp;000&nbsp;FCFA</span></a></li>
+          <li><a href="montage-video-libreville.html">Montage vidéo <span>à partir de 35&nbsp;000&nbsp;FCFA</span></a></li>
+          <li><a href="creation-site-web-libreville.html">Création de site web <span>pack 590&nbsp;000&nbsp;FCFA</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap">
+      <footer class="pied">
+        <ul class="pied__liens">
+          <li><a href="depannage-informatique-libreville.html">Dépannage informatique</a></li>
+          <li><a href="recuperation-de-fichiers-libreville.html">Récupération de fichiers</a></li>
+          <li><a href="rapport-de-stage-memoire.html">Rapport de stage et mémoire</a></li>
+          <li><a href="graphisme-libreville.html">Graphisme</a></li>
+          <li><a href="montage-video-libreville.html">Montage vidéo</a></li>
+          <li><a href="creation-site-web-libreville.html">Création de site web</a></li>
+          <li><a href="donnees-personnelles.html">Données personnelles</a></li>
+        </ul>
+        <p>Aucun cookie, aucun formulaire : ce site ne conserve aucune donnée sur vous.</p>
+        <p>© 2026 NeoSPHERE. Site conçu par Jason Hobby.</p>
+      </footer>
+    </div>
+  </section>
+</main>
+
+<div class="barre">
+  <a class="btn btn--contour btn--petit" href="tel:+24162872449">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h3.5l1.5 4-2 1.5a11 11 0 0 0 5.5 5.5L15 12l4 1.5V17a2 2 0 0 1-2 2A14 14 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg>
+    Appeler
+  </a>
+  <a class="btn btn--soleil btn--petit" href="https://wa.me/24176523089?text=Bonjour%20NeoSPHERE%2C%20je%20vous%20%C3%A9cris%20depuis%20votre%20site.%20Voici%20mon%20besoin%20%3A%20" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 21l1.9-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+    WhatsApp
+  </a>
+</div>
+<!--bot-->
+<section class="bot" id="bot" role="dialog" aria-modal="false" aria-labelledby="bot-titre" tabindex="-1" hidden>
+  <header class="bot__tete">
+    <img class="bot__logo" src="img/logo-mark.webp" width="96" height="96" alt="">
+    <div>
+      <h2 id="bot-titre">Assistant NeoSPHERE</h2>
+      <p>Réponses tirées des informations du site</p>
+    </div>
+    <button class="bot__fermer" type="button" aria-label="Fermer l’assistant"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  </header>
+  <div class="bot__fil" role="log" aria-live="polite" tabindex="0">
+    <p class="bot__charge"><span>Chargement de l’assistant…</span> <a href="https://wa.me/24176523089?text=Bonjour%20NeoSPHERE%2C%20je%20vous%20%C3%A9cris%20depuis%20votre%20site.%20Voici%20mon%20besoin%20%3A%20" target="_blank" rel="noopener">Écrire sur WhatsApp</a></p>
+  </div>
+  <form class="bot__saisie" autocomplete="off">
+    <label class="sr-only" for="bot-q">Votre question</label>
+    <input id="bot-q" type="text" maxlength="200" placeholder="Posez votre question…" enterkeyhint="send" autocomplete="off" autocapitalize="sentences" spellcheck="false">
+    <button class="bot__envoi" type="submit" aria-label="Envoyer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12 20 4l-4 16-4.5-6.5L4 12Z"/></svg></button>
+  </form>
+</section>
+<!--/bot-->
+</body>
+</html>

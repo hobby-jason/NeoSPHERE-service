@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /fiches/
+
+Sitemap: https://neosphere.gt.tc/sitemap.xml

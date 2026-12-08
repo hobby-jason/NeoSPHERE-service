@@ -623,6 +623,41 @@ html.anim.scrub .demontage .pc,html.anim.scrub .demontage .leg,html.anim.scrub .
 .clause .lead{margin-top:1rem;font-size:1.15rem}
 .clause h2{margin-top:2rem;font-size:clamp(1.2rem,1rem + .8vw,1.5rem);max-width:none}
 .clause h2 + p{margin-top:.5rem}
+
+/* Page données personnelles : six zones */
+.donnees-tete{padding-bottom:clamp(2rem,5vw,3rem)}
+.donnees{background:var(--nuit);color:var(--brume);padding-bottom:clamp(3rem,8vw,5rem)}
+.donnees .zone{margin-top:1.25rem;padding:clamp(1.5rem,4vw,2.5rem) clamp(1.1rem,4vw,2.5rem);border-radius:1.1rem;background:var(--nuit-2);border:1px solid rgba(143,211,245,.14);border-left:.3rem solid var(--lagune)}
+.donnees .zone--2,.donnees .zone--4,.donnees .zone--6{border-left-color:var(--soleil)}
+.donnees .zone--refs{background:transparent;border-left-color:rgba(143,211,245,.3)}
+.zone__in{max-width:none}
+.donnees h2{font-size:clamp(1.4rem,1.05rem + 1.5vw,2.1rem);max-width:none}
+.donnees .accroche{margin-top:.5rem;font-weight:600;color:var(--lagune-clair);max-width:62ch}
+.donnees .zone p{margin-top:.8rem;max-width:68ch}
+.donnees .zone .accroche + p{margin-top:1rem}
+.donnees ul{margin:.9rem 0 0;padding-left:1.2rem;display:grid;gap:.4rem;max-width:68ch}
+.donnees ul.principes{list-style:none;padding:0;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:.75rem;max-width:none;margin-top:1.1rem}
+.principes li{padding:1rem 1.1rem;border-radius:.8rem;background:rgba(27,161,222,.1);border:1px solid rgba(143,211,245,.22)}
+.principes strong{display:block;font-family:var(--police-titre);font-size:1.15rem;color:var(--soleil);letter-spacing:.02em}
+.dcartes{display:grid;gap:.8rem;margin-top:1.1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr))}
+.dcarte{padding:1.1rem 1.2rem 1.2rem;border-radius:.8rem;background:rgba(8,32,43,.55);border:1px solid rgba(143,211,245,.16)}
+.dcarte h3{font-size:1.05rem;line-height:1.3;max-width:none}
+.dcarte .verbe{display:block;font-family:var(--police-titre);font-size:1.3rem;color:var(--soleil)}
+.dcarte .droit{display:block;margin-top:.1rem;color:var(--brume)}
+.dcarte p{margin-top:.6rem;font-size:.97rem}
+.donnees .ref{margin-top:.8rem;font-size:.9rem}
+.donnees .ref a,.donnees .lois a{color:var(--lagune-clair);text-decoration:underline;text-underline-offset:.2em}
+.donnees .sous-zone{margin-top:1.8rem;font-size:1.15rem;max-width:none}
+.demarche{list-style:none;padding:0;counter-reset:d;display:grid;gap:.7rem;margin-top:1rem;max-width:none}
+.demarche li{counter-increment:d;display:grid;gap:.15rem;padding:.9rem 1rem .9rem 3.4rem;position:relative;border-radius:.8rem;background:rgba(8,32,43,.55);border:1px solid rgba(143,211,245,.16)}
+.demarche li::before{content:counter(d);position:absolute;left:1rem;top:.85rem;width:1.7rem;height:1.7rem;border-radius:50%;display:grid;place-items:center;background:var(--soleil);color:var(--nuit);font-weight:700}
+.responsable{margin-top:1.5rem;padding:1.1rem 1.2rem;border-radius:.8rem;background:rgba(240,179,35,.1);border:1px solid rgba(240,179,35,.4)}
+.responsable h3{font-size:1.1rem;max-width:none}
+.responsable p{margin-top:.4rem}
+.responsable a{color:var(--brume);text-decoration:underline;text-underline-offset:.2em}
+.mot-fin{margin-top:1.5rem}
+.mot-fin p:last-child{font-family:var(--police-titre);font-size:1.15rem;color:var(--soleil)}
+.donnees .actions{margin-top:2rem}
 .clause + .actions{margin-top:2.5rem}
 
 /* Menu Prestations : le « + » déroule les prix de chaque prestation */

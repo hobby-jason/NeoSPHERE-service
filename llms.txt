@@ -2,7 +2,7 @@
 
 > NeoSPHERE est un service informatique et multimédia basé à Ntoum (Bikélé), près de Libreville, au Gabon. Il dépanne les ordinateurs, récupère les fichiers perdus, rédige et met en page les rapports de stage et mémoires, crée des visuels, monte des vidéos et réalise des sites web. Les devis sont gratuits et se demandent sur WhatsApp.
 
-Mise à jour : 14 novembre 2026. Les prix sont en FCFA et indicatifs : le devis gratuit fixe le prix exact selon le cas.
+Mise à jour : 4 décembre 2026. Les prix sont en FCFA et indicatifs : le devis gratuit fixe le prix exact selon le cas.
 
 ## Pages du site
 
@@ -12,7 +12,7 @@ Mise à jour : 14 novembre 2026. Les prix sont en FCFA et indicatifs : le devis 
 - [Rapport de stage et mémoire](https://neosphere.gt.tc/rapport-de-stage-memoire.html) : saisie, correction, mise en page, impression, reliure. Rapport de stage complet à partir de 55 000 FCFA, mémoire complet à partir de 120 000 FCFA.
 - [Graphisme](https://neosphere.gt.tc/graphisme-libreville.html) : logo, carte de visite, affiche, visuels pour les réseaux sociaux, retouche photo. Carte de visite de 15 000 à 40 000 FCFA, logo simple de 50 000 à 100 000 FCFA.
 - [Montage vidéo](https://neosphere.gt.tc/montage-video-libreville.html) : montage, sous-titrage, miniatures, correction colorimétrique. Vidéo courte à 35 000 FCFA, vidéo de 1 à 3 minutes à partir de 60 000 FCFA.
-- [Création de site web](https://neosphere.gt.tc/creation-site-web-libreville.html) : conception, intégration responsive, référencement de base, mise en ligne. Site vitrine complet à 590 000 FCFA.
+- [Création de site web](https://neosphere.gt.tc/creation-site-web-libreville.html) : conception, intégration responsive, référencement de base, mise en ligne. Site vitrine complet à 495 000 FCFA.
 
 ## Zone d'intervention
 
@@ -21,14 +21,24 @@ Libreville et la zone Ntoum–Bikélé (Estuaire), à domicile ou en entreprise.
 ## Comment demander un devis
 
 1. Écrire sur WhatsApp en décrivant le besoin (une photo ou une capture d'écran aide).
-2. Recevoir le prix, sans engagement.
+2. Recevoir le prix : le devis est gratuit, le diagnostic est payant.
 3. Valider, puis NeoSPHERE intervient.
+
+## Engagements et informations pratiques
+
+- Si la panne n'est pas résolue, aucune intervention n'est facturée : seuls le diagnostic et le déplacement le sont (récupération de fichiers comprise).
+- Les fichiers sont copiés avant toute réparation ; si ce n'est pas possible, le client en est prévenu avant de commencer.
+- Paiement en espèces, Airtel Money ou Moov Money. Un acompte éventuel est précisé au cas par cas dans le devis.
+- Sur rendez-vous. Les pièces ne sont pas incluses dans les tarifs affichés ; leur prix figure dans le devis. La durée d'une intervention est précisée dans le devis.
+- NeoSPHERE intervient sur les ordinateurs, pas sur les téléphones ni les tablettes. Pas de formation proposée.
 
 ## Contact
 
-- WhatsApp : +241 76 52 30 89 (lien direct : https://wa.me/24176523089)
+- WhatsApp : +241 74 93 90 52 (lien direct : https://wa.me/24174939052)
 - Téléphone : +241 62 87 24 49
 - Email : neospheregabon@gmail.com
+- Facebook : https://www.facebook.com/share/1A2JRHrG8K/
+- Chaîne WhatsApp : https://whatsapp.com/channel/0029Vb7MiNVEFeXtjUhutP1H
 - Adresse : Ntoum, Bikélé, Estuaire, Gabon
 
 ## Qui est derrière NeoSPHERE

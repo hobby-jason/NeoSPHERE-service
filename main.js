@@ -179,12 +179,12 @@
   var cta = document.getElementById('ecrire');
   var composeur = document.querySelector('.composeur');
   if (cta && composeur) {
-    var debutMessage = 'Bonjour NeoSPHERE, je vous écris depuis votre site. ';
+    var debutMessage = "Bonjour NeoSPHERE, je vous écris depuis votre site. Voici mon besoin : ";
     composeur.addEventListener('change', function (e) {
       var choix = e.target;
       if (!choix || choix.name !== 'cas') return;
       var suite = choix.getAttribute('data-message') || 'Voici mon besoin : ';
-      cta.href = 'https://wa.me/24176523089?text=' + encodeURIComponent(debutMessage + suite);
+      cta.href = 'https://wa.me/24174939052?text=' + encodeURIComponent(debutMessage + suite);
     });
   }
 })();
